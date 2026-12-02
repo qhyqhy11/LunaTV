@@ -2,17 +2,11 @@
   "cache_time": 7200,
   "api_site": {
     "dyttzy": {
-      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
-      "name": "电影天堂资源",
-      "detail": "http://caiji.dyttzyapi.com"
-    },
-    "heimuer": {
-      "api": "https://json.heimuer.xyz/api.php/provide/vod",
-      "name": "黑木耳",
-      "detail": "https://heimuer.tv"
+      "api": "https://caiji.dyttzy.com/api.php/provide/vod",
+      "name": "电影天堂资源"
     },
     "ruyi": {
-      "api": "http://cj.rycjapi.com/api.php/provide/vod",
+      "api": "https://cj.rycjapi.com/api.php/provide/vod",
       "name": "如意资源"
     },
     "bfzy": {
@@ -21,7 +15,23 @@
     },
     "tyyszy": {
       "api": "https://tyyszy.com/api.php/provide/vod",
-      "name": "天涯资源"
+      "name": "天涯影视资源"
+    },
+    "xbdzy": {
+      "api": "https://www.xbdzy.com/api.php/provide/vod",
+      "name": "新版豆资源"
+    },
+    "maoys": {
+      "api": "https://api.1haozy.com/api.php/provide/vod",
+      "name": "一号资源"
+    },
+    "xiaojiu": {
+      "api": "https://zy.xiaojiu.cc/api.php/provide/vod",
+      "name": "小九资源"
+    },
+    "souav": {
+      "api": "https://api.souavzy.com/api.php/provide/vod",
+      "name": "搜AV资源"
     },
     "ffzy": {
       "api": "http://ffzy5.tv/api.php/provide/vod",
@@ -84,6 +94,10 @@
     "xiaomaomi": {
       "api": "https://zy.xmm.hk/api.php/provide/vod",
       "name": "小猫咪资源"
+    },
+    "1080zy": {
+      "api": "https://api.1080zyku.com/inc/api.php/provide/vod/",
+      "name": "1080资源"
     }
   }
 }
